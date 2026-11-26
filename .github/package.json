@@ -1,0 +1,12 @@
+{
+  "name": "js-servers-project",
+  "version": "1.0.0",
+  "description": "Навчальний проєкт",
+  "main": "src/report.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "NemoN-sketch",
+  "license": "ISC"
+}
